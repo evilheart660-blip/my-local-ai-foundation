@@ -1,0 +1,3 @@
+# Base model is downloaded locally by the setup script.
+# Add your own SYSTEM instructions only when you decide the model's identity and behaviour.
+FROM qwen3:8b
